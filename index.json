@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-27T09:40:00+09:00",
+  "timezone": "Asia/Seoul",
+  "title": "spohub sports schedule JSON",
+  "description": "한국 국내 위주 5개 종목(축구·야구·농구·배구·MMA)의 일정·스코어·상태를 정적으로 제공하는 비공식 JSON API입니다.",
+  "baseUrl": "https://raw.githubusercontent.com/spohub/json/main/",
+  "asOf": "2026-12-27 (KST)",
+  "dataWindow": {
+    "from": "2026-12-26",
+    "to": "2026-12-30"
+  },
+  "today": "2026-12-27",
+  "totalEventCount": 30,
+  "todayEventCount": 6,
+  "sports": {
+    "soccer": {
+      "label": "축구",
+      "file": "data/soccer.json",
+      "url": "https://raw.githubusercontent.com/spohub/json/main/data/soccer.json",
+      "eventCount": 0,
+      "todayEventCount": 0,
+      "seasonStatus": "offseason"
+    },
+    "baseball": {
+      "label": "야구",
+      "file": "data/baseball.json",
+      "url": "https://raw.githubusercontent.com/spohub/json/main/data/baseball.json",
+      "eventCount": 5,
+      "todayEventCount": 0,
+      "seasonStatus": "offseason"
+    },
+    "basketball": {
+      "label": "농구",
+      "file": "data/basketball.json",
+      "url": "https://raw.githubusercontent.com/spohub/json/main/data/basketball.json",
+      "eventCount": 13,
+      "todayEventCount": 4,
+      "seasonStatus": "in_season"
+    },
+    "volleyball": {
+      "label": "배구",
+      "file": "data/volleyball.json",
+      "url": "https://raw.githubusercontent.com/spohub/json/main/data/volleyball.json",
+      "eventCount": 8,
+      "todayEventCount": 2,
+      "seasonStatus": "in_season"
+    },
+    "mma": {
+      "label": "MMA",
+      "file": "data/mma.json",
+      "url": "https://raw.githubusercontent.com/spohub/json/main/data/mma.json",
+      "eventCount": 4,
+      "todayEventCount": 0,
+      "seasonStatus": "in_season"
+    }
+  },
+  "files": {
+    "all": {
+      "file": "data/all.json",
+      "url": "https://raw.githubusercontent.com/spohub/json/main/data/all.json"
+    }
+  }
+}

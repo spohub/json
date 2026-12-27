@@ -1,0 +1,741 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-27T09:40:00+09:00",
+  "timezone": "Asia/Seoul",
+  "sport": "mma",
+  "label": "MMA",
+  "events": [
+    {
+      "id": "roadfc-fight-xmas-2026-12-26",
+      "sport": "mma",
+      "league": "ROAD FC",
+      "eventName": "ROAD FC FIGHT X-MAS",
+      "startTime": "2026-12-26T18:00:00+09:00",
+      "status": "finished",
+      "statusDetail": "종료",
+      "venue": "서울 도무스 압구정 (DOMVS)",
+      "broadcast": [
+        "ROAD FC 공식 유튜브"
+      ],
+      "bouts": [
+        {
+          "order": 1,
+          "card": "undercard",
+          "weightClass": "라이트급 (-70kg)",
+          "red": {
+            "name": "이익재",
+            "result": "loss"
+          },
+          "blue": {
+            "name": "박준현",
+            "result": "win"
+          },
+          "method": "암 트라이앵글 초크",
+          "round": 1,
+          "time": "4:45"
+        },
+        {
+          "order": 2,
+          "card": "undercard",
+          "weightClass": "-65kg 계약체중",
+          "red": {
+            "name": "사르도르 압두사토로프",
+            "result": "loss"
+          },
+          "blue": {
+            "name": "김지경",
+            "result": "win"
+          },
+          "method": "리어네이키드 초크",
+          "round": 2,
+          "time": "4:10"
+        },
+        {
+          "order": 3,
+          "card": "co-main",
+          "weightClass": "-66kg 계약체중",
+          "red": {
+            "name": "최영찬",
+            "result": "loss"
+          },
+          "blue": {
+            "name": "윤민국",
+            "result": "win"
+          },
+          "method": "KO",
+          "round": 1,
+          "time": "2:28"
+        },
+        {
+          "order": 4,
+          "card": "main",
+          "weightClass": "무제한급 RTF CHAMPIONSHIP 타이틀전",
+          "red": {
+            "name": "임동환",
+            "result": "win"
+          },
+          "blue": {
+            "name": "정승호",
+            "result": "loss"
+          },
+          "method": "TKO (펀치)",
+          "round": 2,
+          "time": "2:24"
+        }
+      ],
+      "sourceUrl": "https://www.roadfc.co.kr/main/"
+    },
+    {
+      "id": "ufc-fight-night-2027-01-17-rodriguez-garcia",
+      "sport": "mma",
+      "league": "UFC",
+      "eventName": "UFC Fight Night: Rodriguez vs. Garcia",
+      "startTime": "2027-01-17T07:00:00+09:00",
+      "status": "scheduled",
+      "statusDetail": "예정 (언더카드 07:00 / 메인카드 10:00 KST)",
+      "venue": "American Airlines Center, Dallas, TX, USA",
+      "broadcast": [
+        "TVING",
+        "tvN SPORTS",
+        "UFC Fight Pass"
+      ],
+      "bouts": [
+        {
+          "order": 1,
+          "card": "prelim",
+          "weightClass": "밴텀급",
+          "red": {
+            "name": "John Garza",
+            "result": null
+          },
+          "blue": {
+            "name": "Toshiomi Kazama",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 2,
+          "card": "prelim",
+          "weightClass": "여성 스트로급",
+          "red": {
+            "name": "Sam Hughes",
+            "result": null
+          },
+          "blue": {
+            "name": "Karolina Kowalkiewicz",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 3,
+          "card": "prelim",
+          "weightClass": "헤비급",
+          "red": {
+            "name": "Kennedy Nzechukwu",
+            "result": null
+          },
+          "blue": {
+            "name": "Elisha Ellison",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 4,
+          "card": "prelim",
+          "weightClass": "플라이급",
+          "red": {
+            "name": "Alden Coria",
+            "result": null
+          },
+          "blue": {
+            "name": "Michael Aljarouj",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 5,
+          "card": "prelim",
+          "weightClass": "헤비급",
+          "red": {
+            "name": "Ryan Spann",
+            "result": null
+          },
+          "blue": {
+            "name": "Louie Sutherland",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 6,
+          "card": "prelim",
+          "weightClass": "미들급",
+          "red": {
+            "name": "Gilbert Urbina",
+            "result": null
+          },
+          "blue": {
+            "name": "Robert Valentin",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 7,
+          "card": "prelim",
+          "weightClass": "헤비급",
+          "red": {
+            "name": "Steven Asplund",
+            "result": null
+          },
+          "blue": {
+            "name": "Gokhan Saricam",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 8,
+          "card": "main",
+          "weightClass": "라이트급",
+          "red": {
+            "name": "Magomed Zaynukov",
+            "result": null
+          },
+          "blue": {
+            "name": "Piero Guaylupo",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 9,
+          "card": "main",
+          "weightClass": "라이트급",
+          "red": {
+            "name": "Diego Ferreira",
+            "result": null
+          },
+          "blue": {
+            "name": "MarQuel Mederos",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 10,
+          "card": "main",
+          "weightClass": "웰터급",
+          "red": {
+            "name": "Geoff Neal",
+            "result": null
+          },
+          "blue": {
+            "name": "Chris Curtis",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 11,
+          "card": "main",
+          "weightClass": "웰터급",
+          "red": {
+            "name": "Chidi Njokuani",
+            "result": null
+          },
+          "blue": {
+            "name": "Ignacio Bahamondes",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 12,
+          "card": "main",
+          "weightClass": "웰터급",
+          "red": {
+            "name": "Daniel Rodriguez",
+            "result": null
+          },
+          "blue": {
+            "name": "Roberto Soldić",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 13,
+          "card": "main",
+          "weightClass": "페더급",
+          "red": {
+            "name": "Yair Rodriguez",
+            "result": null
+          },
+          "blue": {
+            "name": "Steve Garcia",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        }
+      ],
+      "sourceUrl": "https://kr.ufc.com/event/ufc-fight-night-january-16-2027"
+    },
+    {
+      "id": "ufc-fight-night-2027-01-24-brady-bonfim",
+      "sport": "mma",
+      "league": "UFC",
+      "eventName": "UFC Fight Night: Brady vs. Bonfim",
+      "startTime": "2027-01-24T07:00:00+09:00",
+      "status": "scheduled",
+      "statusDetail": "예정 (언더카드 07:00 / 메인카드 10:00 KST)",
+      "venue": "Meta APEX, Las Vegas, NV, USA",
+      "broadcast": [
+        "TVING",
+        "tvN SPORTS",
+        "UFC Fight Pass"
+      ],
+      "bouts": [
+        {
+          "order": 1,
+          "card": null,
+          "weightClass": "여성 밴텀급",
+          "red": {
+            "name": "Smilla Sundell",
+            "result": null
+          },
+          "blue": {
+            "name": "Melissa Mullins",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 2,
+          "card": null,
+          "weightClass": "웰터급",
+          "red": {
+            "name": "Ty Miller",
+            "result": null
+          },
+          "blue": {
+            "name": "Christopher Alvidrez",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 3,
+          "card": null,
+          "weightClass": "여성 스트로급",
+          "red": {
+            "name": "Anna Melisano",
+            "result": null
+          },
+          "blue": {
+            "name": "Marina Spasić",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 4,
+          "card": null,
+          "weightClass": "페더급",
+          "red": {
+            "name": "Jamall Emmers",
+            "result": null
+          },
+          "blue": {
+            "name": "Ramiro Jimenez",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 5,
+          "card": null,
+          "weightClass": "페더급",
+          "red": {
+            "name": "Ramon Taveras",
+            "result": null
+          },
+          "blue": {
+            "name": "Roman Puga",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 6,
+          "card": null,
+          "weightClass": "미들급",
+          "red": {
+            "name": "Trent Miller",
+            "result": null
+          },
+          "blue": {
+            "name": "Nick Klein",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 7,
+          "card": null,
+          "weightClass": "라이트헤비급",
+          "red": {
+            "name": "Damian Piwowarczyk",
+            "result": null
+          },
+          "blue": {
+            "name": "Felipe Franco",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 8,
+          "card": null,
+          "weightClass": "페더급",
+          "red": {
+            "name": "Yadier del Valle",
+            "result": null
+          },
+          "blue": {
+            "name": "Ezra Elliot",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 9,
+          "card": null,
+          "weightClass": "미들급",
+          "red": {
+            "name": "Azamat Bekoev",
+            "result": null
+          },
+          "blue": {
+            "name": "Eric McConico",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 10,
+          "card": null,
+          "weightClass": "웰터급",
+          "red": {
+            "name": "Neil Magny",
+            "result": null
+          },
+          "blue": {
+            "name": "Daniil Donchenko",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 11,
+          "card": null,
+          "weightClass": "페더급",
+          "red": {
+            "name": "Pat Sabatini",
+            "result": null
+          },
+          "blue": {
+            "name": "Vinicius Oliveira",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 12,
+          "card": "main",
+          "weightClass": "웰터급",
+          "red": {
+            "name": "Sean Brady",
+            "result": null
+          },
+          "blue": {
+            "name": "Gabriel Bonfim",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        }
+      ],
+      "sourceUrl": "https://kr.ufc.com/event/ufc-fight-night-january-23-2027"
+    },
+    {
+      "id": "ufc-336-2027-01-31-van-kape",
+      "sport": "mma",
+      "league": "UFC",
+      "eventName": "UFC 336: Van vs. Kape",
+      "startTime": "2027-01-31T06:00:00+09:00",
+      "status": "scheduled",
+      "statusDetail": "예정 (언더카드 06:00 / 메인카드 10:00 KST)",
+      "venue": "Scotiabank Arena, Toronto, ON, Canada",
+      "broadcast": [
+        "TVING",
+        "tvN SPORTS",
+        "UFC Fight Pass"
+      ],
+      "bouts": [
+        {
+          "order": 1,
+          "card": null,
+          "weightClass": "미들급",
+          "red": {
+            "name": "Julien Leblanc",
+            "result": null
+          },
+          "blue": {
+            "name": "Vlasto Čepo",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 2,
+          "card": null,
+          "weightClass": "웰터급",
+          "red": {
+            "name": "Cam Nelson",
+            "result": null
+          },
+          "blue": {
+            "name": "Sean Clancy Jr.",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 3,
+          "card": null,
+          "weightClass": "헤비급",
+          "red": {
+            "name": "Tanner Boser",
+            "result": null
+          },
+          "blue": {
+            "name": "José Montanha",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 4,
+          "card": null,
+          "weightClass": "밴텀급",
+          "red": {
+            "name": "Serhiy Sidey",
+            "result": null
+          },
+          "blue": {
+            "name": "Louis Lee Scott",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 5,
+          "card": null,
+          "weightClass": "미들급",
+          "red": {
+            "name": "Marc-Andre Barriault",
+            "result": null
+          },
+          "blue": {
+            "name": "Tresean Gore",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 6,
+          "card": null,
+          "weightClass": "라이트급",
+          "red": {
+            "name": "Lance Gibson Jr.",
+            "result": null
+          },
+          "blue": {
+            "name": "Michael Johnson",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 7,
+          "card": null,
+          "weightClass": "헤비급",
+          "red": {
+            "name": "Gable Steveson",
+            "result": null
+          },
+          "blue": {
+            "name": "Terrance Chatman",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 8,
+          "card": "main",
+          "weightClass": "웰터급 임시 타이틀전",
+          "red": {
+            "name": "Carlos Prates",
+            "result": null
+          },
+          "blue": {
+            "name": "Michael Morales",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 9,
+          "card": "main",
+          "weightClass": "플라이급 타이틀전",
+          "red": {
+            "name": "Joshua Van",
+            "result": null
+          },
+          "blue": {
+            "name": "Manel Kape",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        }
+      ],
+      "sourceUrl": "https://kr.ufc.com/event/ufc-336"
+    }
+  ],
+  "unannouncedTimes": [
+    {
+      "date": "2027-01-02",
+      "organization": "DOMVS(도무스)",
+      "eventName": "DOMVS",
+      "venue": "DOMVS Arena(도무스 압구정)",
+      "note": "일정만 발표, 시작 시각·대진 미발표."
+    },
+    {
+      "date": "2027-01-16",
+      "organization": "블랙컴뱃",
+      "eventName": "블랙컵 결승: 미국 vs 몽골",
+      "venue": "몽골 울란바토르(경기장명 미발표)",
+      "note": "시작 시각·공식 대진 미발표."
+    },
+    {
+      "date": "2027-01-16",
+      "organization": "링챔피언십",
+      "eventName": "Ring Championship 08",
+      "venue": "링 챔피언십 오피셜 아레나, 수원",
+      "note": "메인이벤트 장익환 vs Avliyohon Hamidov 발표, 시작 시각 미정."
+    },
+    {
+      "date": "2027-01-23",
+      "organization": "TFC Korea",
+      "eventName": "TFC 25: NEW WAVE",
+      "venue": "미발표",
+      "note": "일정만 발표, 시작 시각·대진 미발표."
+    },
+    {
+      "date": "2027-03-21",
+      "organization": "ROAD FC",
+      "eventName": "굽네 ROAD FC 080",
+      "venue": "서울 장충체육관",
+      "note": "수집 기간(2026-12 말~2027-01) 밖이라 events에서 제외. 시각 미발표."
+    }
+  ],
+  "notes": [
+    "MMA는 시작 시각이 확인된 대회만 events에 담았습니다. 날짜만 발표되고 시각·대진이 나오지 않은 국내 대회는 unannouncedTimes에 적었습니다.",
+    "ZFN은 2026-12-19 Z-Fight Night 5 이후 다음 대회가 아직 발표되지 않았습니다.",
+    "UFC는 2026-12-13 UFC 335를 끝으로 2026 일정을 마쳤고, 2027년 첫 대회는 한국시간 2027-01-17 UFC Fight Night: Rodriguez vs. Garcia(댈러스)입니다. 시작 시각은 UFC 공식 페이지의 언더카드 시작 기준이며 메인카드 시작 시각을 statusDetail에 함께 적었습니다.",
+    "UFC 1-24·1-31 대회의 bouts 중 card가 null인 경기는 UFC 페이지에서 메인카드/언더카드 구분이 확인되지 않아 비워 둔 것입니다. 1-17 대회는 UFC 페이지의 Prelims/Main Card 구분을 그대로 옮겼습니다.",
+    "ROAD FC FIGHT X-MAS(2026-12-26)는 종료된 대회로 결과를 넣었습니다. 피니시 시각은 스포츠조선·OSEN 현장 기사 기준(윤민국 1R 2:28, 박준현 1R 4:45)이며, 일부 매체는 3:18·4:53으로 적어 차이가 있습니다.",
+    "bouts의 red/blue는 대회 공식 대진 순서(레드 코너·블루 코너) 그대로이며, result는 win/loss입니다."
+  ],
+  "sources": [
+    "https://www.roadfc.co.kr/main/",
+    "https://www.sportschosun.com/sports-news/2026-12-26/202612260100151480011412",
+    "https://kr.ufc.com/events",
+    "https://kr.ufc.com/event/ufc-fight-night-january-16-2027",
+    "https://kr.ufc.com/event/ufc-fight-night-january-23-2027",
+    "https://kr.ufc.com/event/ufc-336",
+    "https://mmma.co.kr/schedule"
+  ]
+}
