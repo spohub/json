@@ -3,75 +3,77 @@
   "updatedAt": "2026-12-27T09:40:00+09:00",
   "timezone": "Asia/Seoul",
   "title": "spohub sports schedule JSON",
-  "description": "한국 국내 위주 5개 종목(축구·야구·농구·배구·MMA)의 일정·스코어·상태를 정적으로 제공하는 비공식 JSON API입니다.",
+  "description": "국내 위주 축구·야구·농구·배구·MMA 일정·스코어 API입니다. 실시간 일정·스코어는 Cloudflare Worker liveApi로 제공하고, 이 저장소에는 매일 갱신되는 MMA 데이터(data/mma.json)와 이 안내 파일만 둡니다.",
   "baseUrl": "https://raw.githubusercontent.com/spohub/json/main/",
-  "asOf": "2026-12-27 (KST)",
-  "dataWindow": {
-    "from": "2026-12-26",
-    "to": "2026-12-30"
-  },
-  "today": "2026-12-27",
-  "totalEventCount": 30,
-  "todayEventCount": 6,
-  "sports": {
-    "soccer": {
-      "label": "축구",
-      "file": "data/soccer.json",
-      "url": "https://raw.githubusercontent.com/spohub/json/main/data/soccer.json",
-      "eventCount": 0,
-      "todayEventCount": 0,
-      "seasonStatus": "offseason"
+  "liveApi": {
+    "baseUrl": "https://spohub-sports-api.spohub.workers.dev",
+    "description": "Cloudflare Workers + KV 기반 스포츠 일정·스코어 JSON API. 축구·야구·농구·배구(네이버 스포츠 기반, 오늘~+6일 7일치 일정과 오늘 경기 스코어·상태)와 MMA 대회·대진·결과를 제공합니다. 모든 응답에 Access-Control-Allow-Origin: * 가 포함되어 웹·앱에서 바로 호출할 수 있습니다.",
+    "sports": [
+      "soccer",
+      "baseball",
+      "basketball",
+      "volleyball",
+      "mma"
+    ],
+    "update": {
+      "live": "1분 크론 + 스마트 게이팅 — live 경기 또는 경기 시작 -4시간 ~ +15분인 경기가 있을 때만 네이버 today-games를 호출해 변경 시에만 KV에 반영",
+      "week": "6시간마다(03:00·09:00·15:00·21:00 KST) 오늘~+6일 7일치 일정 갱신",
+      "mma": "매일 10:00 KST MMA 일정·결과 확인 후 data/mma.json과 KV schedule:mma를 함께 갱신"
     },
-    "baseball": {
-      "label": "야구",
-      "file": "data/baseball.json",
-      "url": "https://raw.githubusercontent.com/spohub/json/main/data/baseball.json",
-      "eventCount": 5,
-      "todayEventCount": 0,
-      "seasonStatus": "offseason"
-    },
-    "basketball": {
-      "label": "농구",
-      "file": "data/basketball.json",
-      "url": "https://raw.githubusercontent.com/spohub/json/main/data/basketball.json",
-      "eventCount": 13,
-      "todayEventCount": 4,
-      "seasonStatus": "in_season"
-    },
-    "volleyball": {
-      "label": "배구",
-      "file": "data/volleyball.json",
-      "url": "https://raw.githubusercontent.com/spohub/json/main/data/volleyball.json",
-      "eventCount": 8,
-      "todayEventCount": 2,
-      "seasonStatus": "in_season"
-    },
-    "mma": {
-      "label": "MMA",
-      "file": "data/mma.json",
-      "url": "https://raw.githubusercontent.com/spohub/json/main/data/mma.json",
-      "eventCount": 4,
-      "todayEventCount": 0,
-      "seasonStatus": "in_season"
+    "endpoints": {
+      "health": {
+        "method": "GET",
+        "path": "/health",
+        "url": "https://spohub-sports-api.spohub.workers.dev/health",
+        "description": "상태, 1분 게이팅(activeWindow), 마지막 갱신 시각, 경기 수, 엔드포인트 목록"
+      },
+      "schedule": {
+        "method": "GET",
+        "path": "/api/schedule",
+        "url": "https://spohub-sports-api.spohub.workers.dev/api/schedule",
+        "description": "7일치 표준 스키마 일정·스코어. 쿼리: date=YYYY-MM-DD, sport=soccer|baseball|basketball|volleyball|mma|others, kind=match|relay|event, status=scheduled|live|finished|postponed|suspended|canceled, pretty=1"
+      },
+      "today": {
+        "method": "GET",
+        "path": "/api/today",
+        "url": "https://spohub-sports-api.spohub.workers.dev/api/today",
+        "description": "오늘(KST) 경기 목록과 최신 스코어·상태. 쿼리: sport, kind, status"
+      },
+      "live": {
+        "method": "GET",
+        "path": "/api/live",
+        "url": "https://spohub-sports-api.spohub.workers.dev/api/live",
+        "description": "지금 status=live 인 경기만. 쿼리: sport, date, kind"
+      },
+      "game": {
+        "method": "GET",
+        "path": "/api/games/:gameId",
+        "url": "https://spohub-sports-api.spohub.workers.dev/api/games/:gameId",
+        "description": "단일 경기 조회(MMA 대회 id 포함). ?detail=1 이면 네이버 상세 API를 실시간 호출"
+      },
+      "mma": {
+        "method": "GET",
+        "path": "/api/mma",
+        "url": "https://spohub-sports-api.spohub.workers.dev/api/mma",
+        "description": "MMA 대회·대진·결과 문서(data/mma.json과 같은 내용 + summary). 쿼리: status, league, pretty=1"
+      }
     }
   },
   "files": {
-    "all": {
-      "file": "data/all.json",
-      "url": "https://raw.githubusercontent.com/spohub/json/main/data/all.json"
-    },
-    "naverGameApis": {
-      "file": "data/naver-game-apis.json",
-      "url": "https://raw.githubusercontent.com/spohub/json/main/data/naver-game-apis.json",
-      "description": "네이버 스포츠 '오늘의 경기' 기준 2026-12-28 ~ 2027-01-03(7일) 전체 종목 경기 상세 API 주소 목록(216건). 네이버 스포츠 비공식 내부 API(api-gw.sports.naver.com)의 gameId·apiUrl·webUrl·종목·리그·시각·상태·홈/원정 정보",
-      "updatedAt": "2026-12-28T10:00:45+09:00",
-      "dateRange": {
-        "start": "2026-12-28",
-        "end": "2027-01-03",
-        "days": 7
-      },
-      "apiTemplate": "https://api-gw.sports.naver.com/schedule/games/{gameId}",
-      "gameCount": 216
+    "mma": {
+      "sport": "mma",
+      "label": "MMA",
+      "file": "data/mma.json",
+      "url": "https://raw.githubusercontent.com/spohub/json/main/data/mma.json",
+      "description": "MMA 대회 일정·대진·결과 (ROAD FC·UFC 등). 매일 10:00 KST 갱신, Cloudflare KV schedule:mma와 같은 내용. 대회 4건 + 시각 미정 5건.",
+      "updatedAt": "2026-12-27T09:40:00+09:00",
+      "eventCount": 4,
+      "unannouncedTimesCount": 5
     }
-  }
+  },
+  "notes": [
+    "2026-12-28 정리: Cloudflare Worker(spohub-sports-api)로 전환한 뒤 쓰지 않는 정적 스냅샷 6개(data/naver-game-apis.json, data/all.json, data/soccer.json, data/baseball.json, data/basketball.json, data/volleyball.json)를 저장소에서 삭제했습니다.",
+    "축구·야구·농구·배구 일정·스코어와 실시간 상태는 위 liveApi 엔드포인트를 사용하세요.",
+    "data/mma.json의 updatedAt·eventCount·unannouncedTimesCount는 위 updatedAt 시점 기준이며, MMA 갱신 때 data/mma.json의 내용이 바뀔 수 있습니다."
+  ]
 }
