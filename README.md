@@ -21,6 +21,7 @@ GitHub Raw에서 바로 받아갈 수 있습니다. (기본 브랜치 `main`)
 | `data/basketball.json` | 농구 (KBL·WKBL) | https://raw.githubusercontent.com/spohub/json/main/data/basketball.json |
 | `data/volleyball.json` | 배구 (V-리그 남자부·여자부) | https://raw.githubusercontent.com/spohub/json/main/data/volleyball.json |
 | `data/mma.json` | MMA (ROAD FC·UFC 등) | https://raw.githubusercontent.com/spohub/json/main/data/mma.json |
+| `data/naver-game-apis.json` | 네이버 스포츠 2026-12-28 ~ 2027-01-03 전체 종목 경기 목록과 경기 상세 API 주소 (216건) | https://raw.githubusercontent.com/spohub/json/main/data/naver-game-apis.json |
 
 ```bash
 curl -s https://raw.githubusercontent.com/spohub/json/main/data/basketball.json
@@ -42,6 +43,7 @@ data/basketball.json
 data/volleyball.json
 data/mma.json
 data/all.json           5개 종목 통합 파일
+data/naver-game-apis.json  네이버 스포츠 일주일치 전체 종목 경기 API 주소 목록
 README.md
 ```
 
@@ -133,6 +135,59 @@ README.md
 | **합계** | `data/all.json` | **30** | **6** | |
 
 종목별 파일의 `notes`와 `unannouncedTimes`(MMA)에 제외·미확정 항목을 적어 두었습니다.
+
+## 네이버 스포츠 경기 API 목록 (`data/naver-game-apis.json`)
+
+네이버 스포츠 '오늘의 경기'(일정/결과) 목록에 뜨는 경기의 `gameId`와, 그 `gameId`의 상세 데이터가 있는
+네이버 스포츠 비공식 내부 API 주소를 **2026-12-28 ~ 2027-01-03(7일, KST) 전체 종목**에 대해 모은 파일입니다.
+(기준 시각은 파일의 `updatedAt`)
+
+- Raw: https://raw.githubusercontent.com/spohub/json/main/data/naver-game-apis.json
+- 목록 건수: **216건** (중복 `gameId` 없음)
+  - 날짜별: 12-28 28 · 12-29 17 · 12-30 35 · 12-31 30 · 01-01 24 · 01-02 35 · 01-03 47
+  - 종목별: 축구 104 · 농구 79 · 배구 19 · 일반 8 · 야구 6 (골프·e스포츠는 이번 주간 0건, 사유는 `notes`)
+- 경기 상세 API: `https://api-gw.sports.naver.com/schedule/games/{gameId}` (`apiTemplate`)
+- 네이버 스포츠 경기 페이지: `https://m.sports.naver.com/game/{gameId}` (`webUrlTemplate`)
+
+### `data/naver-game-apis.json` 주요 필드
+
+| 필드 | 설명 |
+| --- | --- |
+| `schemaVersion` / `updatedAt` / `timezone` | 기존 파일과 동일 (`1.0.0`, ISO 8601 `+09:00`, `Asia/Seoul`) |
+| `dateRange` | `{ "start": "2026-12-28", "end": "2027-01-03", "days": 7 }` |
+| `apiTemplate` / `webUrlTemplate` | 경기 상세 API·경기 페이지 주소 템플릿 (`{gameId}` 치환) |
+| `listEndpoint` | 목록을 받아온 네이버 '오늘의 경기' API (`.../schedule/today-games?date=YYYY-MM-DD`) |
+| `source` | `NAVER Sports (unofficial internal API)` |
+| `notes` | 수집 방식·CORS/헤더 제약·비시즌/0건 종목 등 참고 메모 (string[]) |
+| `verification` | 수집·검증 결과 (종목별 교차 확인 건수, 상세 API 표본 응답, CORS 결과 등) |
+| `summary` | 전체/날짜별/종목별/카테고리별 건수와 상태 분포 |
+| `games` | 경기 배열 (날짜 → 경기 시각 → 종목 순) |
+
+**`games[]` 항목**
+
+| 필드 | 설명 |
+| --- | --- |
+| `gameId` | 네이버 스포츠 경기 ID (대소문자 구분) |
+| `apiUrl` | `https://api-gw.sports.naver.com/schedule/games/{gameId}` |
+| `webUrl` | `https://m.sports.naver.com/game/{gameId}` |
+| `date` / `startTime` | 경기 날짜(`YYYY-MM-DD`) / 시작 시각 ISO 8601 `+09:00` |
+| `sport` / `sportLabel` | 네이버 superCategoryId (`football`·`baseball`·`basketball`·`volleyball`·`general`) / 한글 라벨 |
+| `upperCategoryId` / `upperCategoryLabel` | 국내·해외 구분 (`kfootball`·`wfootball`·`kbaseball`·`wbaseball`·`kbasketball`·`wbasketball`·`kvolleyball`·`others`) / 한글 라벨 |
+| `categoryId` / `league` | 리그 코드 (`epl`·`nba`·`kbl` 등) / 리그명 |
+| `kind` | `match`(홈·원정 팀이 있는 경기, 185건) · `relay`(자체 중계 프로그램, 25건, `relayUrl` 포함) · `event`(일반 이벤트, 6건) |
+| `title` | 경기명 (`홈 vs 원정` 또는 네이버 제목) |
+| `home` / `away` | `{ name, code, score, emblemUrl }` — `kind`가 `match`가 아니면 `null` |
+| `winner` | `HOME`·`AWAY`·`DRAW`, 종료된 `match`에만 값(아니면 `null`) |
+| `status` / `statusNormalized` | 네이버 원시 코드(`BEFORE`·`STARTED`·`RESULT`) / 정규화(`scheduled`·`live`·`finished`·`postponed`·`suspended`·`canceled`) |
+| `statusLabel` / `statusNum` | 네이버 `statusInfo`(예: `경기종료`, `3쿼터`) / `statusNum` |
+| `cancel`·`suspended`·`postponed`·`reversedHomeAway`·`timeTbd` | 네이버 원시 플래그 |
+| `stadium` / `round` / `roundCode` | 경기장 / 라운드 표시(예: `16`, `3R`) / 라운드 코드(예: `nba_r`) |
+
+> ⚠️ **브라우저에서 직접 호출은 막힙니다.** 네이버 스포츠 API는 `Origin` 헤더를 검사해, 다른 도메인의
+> 웹 페이지에서 `fetch`로 부르면 **HTTP 403**을 돌려줍니다(`Origin: https://m.sports.naver.com`은 200 +
+> `Access-Control-Allow-Origin`). 서버(프록시)에서 호출하거나 브라우저라면 자체 백엔드를 거쳐야 합니다.
+> 서버에서 부를 때도 `Accept-Encoding: gzip, deflate, br` 등 브라우저 유사 헤더가 없으면 응답 없이
+> 타임아웃됐습니다. 자세한 내용은 파일의 `notes`·`verification`을 참고하세요.
 
 ## 수집 기준과 주의사항
 
