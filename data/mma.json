@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-27T09:40:00+09:00",
+  "updatedAt": "2026-12-29T10:17:13+09:00",
   "timezone": "Asia/Seoul",
   "sport": "mma",
   "label": "MMA",
@@ -32,7 +32,7 @@
           },
           "method": "암 트라이앵글 초크",
           "round": 1,
-          "time": "4:45"
+          "time": "4:54"
         },
         {
           "order": 2,
@@ -682,6 +682,152 @@
         }
       ],
       "sourceUrl": "https://kr.ufc.com/event/ufc-336"
+    },
+    {
+      "id": "ufc-fight-night-2027-02-07-salkilld-saint-denis",
+      "sport": "mma",
+      "league": "UFC",
+      "eventName": "UFC Fight Night: Salkilld vs. Saint Denis",
+      "startTime": "2027-02-07T07:00:00+09:00",
+      "status": "scheduled",
+      "statusDetail": "예정 (언더카드 07:00 / 메인카드 10:00 KST)",
+      "venue": "Afterpay Arena, Sydney Olympic Park, NSW, Australia",
+      "broadcast": [
+        "TVING",
+        "tvN SPORTS",
+        "UFC Fight Pass"
+      ],
+      "bouts": [
+        {
+          "order": 1,
+          "card": null,
+          "weightClass": "페더급",
+          "red": {
+            "name": "Kaan Ofli",
+            "result": null
+          },
+          "blue": {
+            "name": "Joanderson Brito",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 2,
+          "card": null,
+          "weightClass": "페더급",
+          "red": {
+            "name": "Marwan Rahiki",
+            "result": null
+          },
+          "blue": {
+            "name": "JooSang Yoo",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 3,
+          "card": null,
+          "weightClass": "웰터급",
+          "red": {
+            "name": "Jonathan Micallef",
+            "result": null
+          },
+          "blue": {
+            "name": "Sam Patterson",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 4,
+          "card": null,
+          "weightClass": "미들급",
+          "red": {
+            "name": "Ben Johnston",
+            "result": null
+          },
+          "blue": {
+            "name": "Preston La Grange",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 5,
+          "card": null,
+          "weightClass": "여성 밴텀급",
+          "red": {
+            "name": "Nina Milošević",
+            "result": null
+          },
+          "blue": {
+            "name": "Josiane Nunes",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 6,
+          "card": null,
+          "weightClass": "라이트헤비급",
+          "red": {
+            "name": "Modestas Bukauskas",
+            "result": null
+          },
+          "blue": {
+            "name": "Jimmy Crute",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 7,
+          "card": null,
+          "weightClass": "라이트헤비급",
+          "red": {
+            "name": "Bogdan Guskov",
+            "result": null
+          },
+          "blue": {
+            "name": "Robert Whittaker",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 8,
+          "card": "main",
+          "weightClass": "라이트급",
+          "red": {
+            "name": "Quillan Salkilld",
+            "result": null
+          },
+          "blue": {
+            "name": "Benoît Saint Denis",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        }
+      ],
+      "sourceUrl": "https://kr.ufc.com/event/ufc-fight-night-february-06-2027"
     }
   ],
   "unannouncedTimes": [
@@ -710,8 +856,8 @@
       "date": "2027-01-23",
       "organization": "TFC Korea",
       "eventName": "TFC 25: NEW WAVE",
-      "venue": "미발표",
-      "note": "일정만 발표, 시작 시각·대진 미발표."
+      "venue": "경기 김포 TFC 드림센터",
+      "note": "시작 시각 미발표. 2026-12-27 언더카드 4번째 대진(김민석 vs 박준현, 웰터급) 발표."
     },
     {
       "date": "2027-03-21",
@@ -726,8 +872,9 @@
     "ZFN은 2026-12-19 Z-Fight Night 5 이후 다음 대회가 아직 발표되지 않았습니다.",
     "UFC는 2026-12-13 UFC 335를 끝으로 2026 일정을 마쳤고, 2027년 첫 대회는 한국시간 2027-01-17 UFC Fight Night: Rodriguez vs. Garcia(댈러스)입니다. 시작 시각은 UFC 공식 페이지의 언더카드 시작 기준이며 메인카드 시작 시각을 statusDetail에 함께 적었습니다.",
     "UFC 1-24·1-31 대회의 bouts 중 card가 null인 경기는 UFC 페이지에서 메인카드/언더카드 구분이 확인되지 않아 비워 둔 것입니다. 1-17 대회는 UFC 페이지의 Prelims/Main Card 구분을 그대로 옮겼습니다.",
-    "ROAD FC FIGHT X-MAS(2026-12-26)는 종료된 대회로 결과를 넣었습니다. 피니시 시각은 스포츠조선·OSEN 현장 기사 기준(윤민국 1R 2:28, 박준현 1R 4:45)이며, 일부 매체는 3:18·4:53으로 적어 차이가 있습니다.",
-    "bouts의 red/blue는 대회 공식 대진 순서(레드 코너·블루 코너) 그대로이며, result는 win/loss입니다."
+    "ROAD FC FIGHT X-MAS(2026-12-26)는 종료된 대회로 결과를 넣었습니다. 피니시 시각은 ROAD FC 공식 결과 기준(윤민국 1R 2:28, 박준현 1R 4:54)이며, 일부 매체는 3:18·4:45·4:53으로 적어 차이가 있습니다.",
+    "bouts의 red/blue는 대회 공식 대진 순서(레드 코너·블루 코너) 그대로이며, result는 win/loss입니다.",
+    "UFC 1-17 대회의 Gilbert Urbina vs Robert Valentin 경기는 2026-12-28 해외 보도에 따르면 Urbina 부상 이탈 소식이 있으나, kr.ufc.com 공식 페이지에는 아직 등재돼 있어 대진을 유지했습니다."
   ],
   "sources": [
     "https://www.roadfc.co.kr/main/",
@@ -736,6 +883,8 @@
     "https://kr.ufc.com/event/ufc-fight-night-january-16-2027",
     "https://kr.ufc.com/event/ufc-fight-night-january-23-2027",
     "https://kr.ufc.com/event/ufc-336",
-    "https://mmma.co.kr/schedule"
+    "https://mmma.co.kr/schedule",
+    "https://kr.ufc.com/event/ufc-fight-night-february-06-2027",
+    "https://mmma.co.kr/post/cmy5pyij501p827a2a2u42cps"
   ]
 }
