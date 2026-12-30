@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-29T10:17:13+09:00",
+  "updatedAt": "2026-12-30T10:10:50+09:00",
   "timezone": "Asia/Seoul",
   "sport": "mma",
   "label": "MMA",
@@ -489,6 +489,22 @@
         {
           "order": 11,
           "card": null,
+          "weightClass": "헤비급",
+          "red": {
+            "name": "Curtis Blaydes",
+            "result": null
+          },
+          "blue": {
+            "name": "Tyrell Fortune",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 12,
+          "card": null,
           "weightClass": "페더급",
           "red": {
             "name": "Pat Sabatini",
@@ -503,7 +519,7 @@
           "time": null
         },
         {
-          "order": 12,
+          "order": 13,
           "card": "main",
           "weightClass": "웰터급",
           "red": {
