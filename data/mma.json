@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-30T10:10:50+09:00",
+  "updatedAt": "2027-01-01T10:13:14+09:00",
   "timezone": "Asia/Seoul",
   "sport": "mma",
   "label": "MMA",
@@ -84,6 +84,54 @@
         }
       ],
       "sourceUrl": "https://www.roadfc.co.kr/main/"
+    },
+    {
+      "id": "domvs-34-2027-01-02",
+      "sport": "mma",
+      "league": "DOMVS",
+      "eventName": "DOMVS 34",
+      "startTime": "2027-01-02T22:00:00+09:00",
+      "status": "scheduled",
+      "statusDetail": "예정 (입장 20:00 / 주요 경기 22:00 KST)",
+      "venue": "서울 강남구 압구정로46길 35 DOMVS Arena (도무스 압구정)",
+      "broadcast": [
+        "도무스 공식 유튜브"
+      ],
+      "bouts": [
+        {
+          "order": 4,
+          "card": null,
+          "weightClass": "-85kg 계약체중",
+          "red": {
+            "name": "진성훈",
+            "result": null
+          },
+          "blue": {
+            "name": "정정훈",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 5,
+          "card": "main",
+          "weightClass": "-65kg 계약체중",
+          "red": {
+            "name": "박상빈",
+            "result": null
+          },
+          "blue": {
+            "name": "양하준",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        }
+      ],
+      "sourceUrl": "https://mmma.co.kr/post/cmy70mqpn06ro27dtvpb01w7b"
     },
     {
       "id": "ufc-fight-night-2027-01-17-rodriguez-garcia",
@@ -848,13 +896,6 @@
   ],
   "unannouncedTimes": [
     {
-      "date": "2027-01-02",
-      "organization": "DOMVS(도무스)",
-      "eventName": "DOMVS",
-      "venue": "DOMVS Arena(도무스 압구정)",
-      "note": "일정만 발표, 시작 시각·대진 미발표."
-    },
-    {
       "date": "2027-01-16",
       "organization": "블랙컴뱃",
       "eventName": "블랙컵 결승: 미국 vs 몽골",
@@ -866,7 +907,7 @@
       "organization": "링챔피언십",
       "eventName": "Ring Championship 08",
       "venue": "링 챔피언십 오피셜 아레나, 수원",
-      "note": "메인이벤트 장익환 vs Avliyohon Hamidov 발표, 시작 시각 미정."
+      "note": "메인이벤트 장익환 vs 키노시타 료마(Ryoma Kinoshita)로 상대 교체 (기존 Avliyohon Hamidov 비자 문제 이탈, 2026-12-30 발표). 시작 시각 미정."
     },
     {
       "date": "2027-01-23",
@@ -890,7 +931,8 @@
     "UFC 1-24·1-31 대회의 bouts 중 card가 null인 경기는 UFC 페이지에서 메인카드/언더카드 구분이 확인되지 않아 비워 둔 것입니다. 1-17 대회는 UFC 페이지의 Prelims/Main Card 구분을 그대로 옮겼습니다.",
     "ROAD FC FIGHT X-MAS(2026-12-26)는 종료된 대회로 결과를 넣었습니다. 피니시 시각은 ROAD FC 공식 결과 기준(윤민국 1R 2:28, 박준현 1R 4:54)이며, 일부 매체는 3:18·4:45·4:53으로 적어 차이가 있습니다.",
     "bouts의 red/blue는 대회 공식 대진 순서(레드 코너·블루 코너) 그대로이며, result는 win/loss입니다.",
-    "UFC 1-17 대회의 Gilbert Urbina vs Robert Valentin 경기는 2026-12-28 해외 보도에 따르면 Urbina 부상 이탈 소식이 있으나, kr.ufc.com 공식 페이지에는 아직 등재돼 있어 대진을 유지했습니다."
+    "UFC 1-17 대회의 Gilbert Urbina vs Robert Valentin 경기는 2026-12-28 해외 보도에 따르면 Urbina 부상 이탈 소식이 있으나, kr.ufc.com 공식 페이지에는 아직 등재돼 있어 대진을 유지했습니다.",
+    "DOMVS 34(2027-01-02)는 입장 20:00 / 주요 경기 22:00 KST로 일정이 확정돼 events에 편입했습니다. 공개 기사로 확인된 4경기(진성훈 vs 정정훈)와 마지막 경기(박상빈 vs 양하준)만 우선 수록했고, 1~3경기 세부 대진은 공식 전체 텍스트 확인 전이라 비워 두었습니다."
   ],
   "sources": [
     "https://www.roadfc.co.kr/main/",
@@ -901,6 +943,10 @@
     "https://kr.ufc.com/event/ufc-336",
     "https://mmma.co.kr/schedule",
     "https://kr.ufc.com/event/ufc-fight-night-february-06-2027",
-    "https://mmma.co.kr/post/cmy5pyij501p827a2a2u42cps"
+    "https://mmma.co.kr/post/cmy5pyij501p827a2a2u42cps",
+    "https://mmma.co.kr/post/cmy70mqpn06ro27dtvpb01w7b",
+    "https://mmma.co.kr/post/cmy8c9ook06j227rvzmcuec99",
+    "https://mmma.co.kr/post/cmya1ah81019j2715xdijq95y",
+    "https://mmma.co.kr/event/ringchampionship-08"
   ]
 }
