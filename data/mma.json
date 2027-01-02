@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2027-01-01T10:13:14+09:00",
+  "updatedAt": "2027-01-02T10:13:42+09:00",
   "timezone": "Asia/Seoul",
   "sport": "mma",
   "label": "MMA",
@@ -132,6 +132,100 @@
         }
       ],
       "sourceUrl": "https://mmma.co.kr/post/cmy70mqpn06ro27dtvpb01w7b"
+    },
+    {
+      "id": "ring-championship-08-2027-01-16",
+      "sport": "mma",
+      "league": "링챔피언십",
+      "eventName": "Ring Championship 08",
+      "startTime": "2027-01-16T15:00:00+09:00",
+      "status": "scheduled",
+      "statusDetail": "예정 (입장 14:30 / 시작 15:00 KST)",
+      "venue": "링 챔피언십 오피셜 아레나, 수원 (경기 수원시 팔달구 정조로 735, 4층)",
+      "broadcast": [],
+      "bouts": [
+        {
+          "order": 1,
+          "card": null,
+          "weightClass": "플라이급",
+          "red": {
+            "name": "유민규",
+            "result": null
+          },
+          "blue": {
+            "name": "유병현",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 2,
+          "card": null,
+          "weightClass": "밴텀급",
+          "red": {
+            "name": "박종준",
+            "result": null
+          },
+          "blue": {
+            "name": "김익천",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 3,
+          "card": null,
+          "weightClass": "라이트헤비급",
+          "red": {
+            "name": "김현민",
+            "result": null
+          },
+          "blue": {
+            "name": "송현우",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 4,
+          "card": null,
+          "weightClass": "밴텀급",
+          "red": {
+            "name": "손근호",
+            "result": null
+          },
+          "blue": {
+            "name": "문국환",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        },
+        {
+          "order": 5,
+          "card": "main",
+          "weightClass": "밴텀급",
+          "red": {
+            "name": "장익환",
+            "result": null
+          },
+          "blue": {
+            "name": "키노시타 료마",
+            "result": null
+          },
+          "method": null,
+          "round": null,
+          "time": null
+        }
+      ],
+      "sourceUrl": "https://mmma.co.kr/event/ringchampionship-08"
     },
     {
       "id": "ufc-fight-night-2027-01-17-rodriguez-garcia",
@@ -903,13 +997,6 @@
       "note": "시작 시각·공식 대진 미발표."
     },
     {
-      "date": "2027-01-16",
-      "organization": "링챔피언십",
-      "eventName": "Ring Championship 08",
-      "venue": "링 챔피언십 오피셜 아레나, 수원",
-      "note": "메인이벤트 장익환 vs 키노시타 료마(Ryoma Kinoshita)로 상대 교체 (기존 Avliyohon Hamidov 비자 문제 이탈, 2026-12-30 발표). 시작 시각 미정."
-    },
-    {
       "date": "2027-01-23",
       "organization": "TFC Korea",
       "eventName": "TFC 25: NEW WAVE",
@@ -932,7 +1019,8 @@
     "ROAD FC FIGHT X-MAS(2026-12-26)는 종료된 대회로 결과를 넣었습니다. 피니시 시각은 ROAD FC 공식 결과 기준(윤민국 1R 2:28, 박준현 1R 4:54)이며, 일부 매체는 3:18·4:45·4:53으로 적어 차이가 있습니다.",
     "bouts의 red/blue는 대회 공식 대진 순서(레드 코너·블루 코너) 그대로이며, result는 win/loss입니다.",
     "UFC 1-17 대회의 Gilbert Urbina vs Robert Valentin 경기는 2026-12-28 해외 보도에 따르면 Urbina 부상 이탈 소식이 있으나, kr.ufc.com 공식 페이지에는 아직 등재돼 있어 대진을 유지했습니다.",
-    "DOMVS 34(2027-01-02)는 입장 20:00 / 주요 경기 22:00 KST로 일정이 확정돼 events에 편입했습니다. 공개 기사로 확인된 4경기(진성훈 vs 정정훈)와 마지막 경기(박상빈 vs 양하준)만 우선 수록했고, 1~3경기 세부 대진은 공식 전체 텍스트 확인 전이라 비워 두었습니다."
+    "DOMVS 34(2027-01-02)는 입장 20:00 / 주요 경기 22:00 KST로 일정이 확정돼 events에 편입했습니다. 공개 기사로 확인된 4경기(진성훈 vs 정정훈)와 마지막 경기(박상빈 vs 양하준)만 우선 수록했고, 1~3경기 세부 대진은 공식 전체 텍스트 확인 전이라 비워 두었습니다.",
+    "Ring Championship 08(2027-01-16)은 입장 14:30 / 시작 15:00 KST로 시각이 확정돼 events에 편입했습니다. 대진표에 순서가 확정된 5경기(메인 장익환 vs 키노시타 료마 등)를 수록했고, 순서 미정 발표 대진 3건(구교현 vs AZAMAT, 김만기 vs 김종원, 이태호 vs 최찬형)은 아직 순번이 없어 bouts에서 제외했습니다."
   ],
   "sources": [
     "https://www.roadfc.co.kr/main/",
